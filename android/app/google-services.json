@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "640166053803",
+    "project_id": "saltmcpepper-3db76",
+    "storage_bucket": "saltmcpepper-3db76.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640166053803:android:a05bf57e6ee0832a56f4ee",
+        "android_client_info": {
+          "package_name": "com.example.saltmcpepper"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAyTdH-yP0__z2adCqGEV7UZ-1pFW1YTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
